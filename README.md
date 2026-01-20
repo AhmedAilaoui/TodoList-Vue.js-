@@ -247,8 +247,7 @@ Les contributions sont les bienvenues ! Pour contribuer :
 
 ## 👨‍💻 Auteur
 
-**Votre Nom**
-- GitHub : [@votre-username](https://github.com/votre-username)
+**Ahmed Ezzine Ailaoui**
 - LinkedIn : [Ahmed ezzine Ailaoui]([https://linkedin.com/in/votre-profil](https://www.linkedin.com/in/ahmed-ezzine-ailaoui-a40380254/))
 - Email : vahmedailaoui2002@gmail.com
 
